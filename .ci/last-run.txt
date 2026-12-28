@@ -1,7 +1,7 @@
-run:       2026-12-27T16:12:31Z
-exit code: 0
+run:       2026-12-28T20:01:49Z
+exit code: 1
 ---
-[pipeline] 2026-12-27T16:11:27.026Z  v1.0.0
+[pipeline] 2026-12-28T20:01:21.018Z  v1.0.0
 [pipeline] 30 formats to publish
 [crosswalk] fetching db_playerids.csv ...
 [crosswalk] 6436 sleeper ids, 406 ktc ids
@@ -17,243 +17,100 @@ exit code: 0
 [history] sf: 110 weekly points, 950 players, 2024-09-20 -> 2026-12-25
 
 [format] 1qb-8tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9123 | Ja'Marr Chase 9076 | Bijan Robinson 8936 | CeeDee Lamb 8199
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9130 | Ja'Marr Chase 9082 | Bijan Robinson 8952 | CeeDee Lamb 8212
   [publish] ok - 586 assets live
 
 [format] 1qb-8tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9114 | Ja'Marr Chase 9112 | Bijan Robinson 8901 | CeeDee Lamb 8226
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9122 | Ja'Marr Chase 9117 | Bijan Robinson 8919 | CeeDee Lamb 8239
   [publish] ok - 586 assets live
 
 [format] 1qb-8tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9125 | Jahmyr Gibbs 9111 | Bijan Robinson 8889 | CeeDee Lamb 8236
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9131 | Jahmyr Gibbs 9119 | Bijan Robinson 8907 | CeeDee Lamb 8250
   [publish] ok - 586 assets live
 
 [format] 1qb-10tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9120 | Ja'Marr Chase 9081 | Bijan Robinson 8930 | CeeDee Lamb 8201
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Jahmyr Gibbs 9128 | Ja'Marr Chase 9086 | Bijan Robinson 8948 | CeeDee Lamb 8215
   [publish] ok - 586 assets live
 
 [format] 1qb-10tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9116 | Jahmyr Gibbs 9112 | Bijan Robinson 8897 | CeeDee Lamb 8230
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9123 | Jahmyr Gibbs 9120 | Bijan Robinson 8914 | CeeDee Lamb 8243
   [publish] ok - 586 assets live
 
 [format] 1qb-10tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9131 | Jahmyr Gibbs 9110 | Bijan Robinson 8885 | CeeDee Lamb 8240
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9136 | Jahmyr Gibbs 9117 | Bijan Robinson 8901 | CeeDee Lamb 8253
   [publish] ok - 586 assets live
 
 [format] 1qb-12tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9116 | Jahmyr Gibbs 9113 | Bijan Robinson 8899 | CeeDee Lamb 8229
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9122 | Jahmyr Gibbs 9121 | Bijan Robinson 8917 | CeeDee Lamb 8243
   [publish] ok - 586 assets live
 
 [format] 1qb-12tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9156 | Jahmyr Gibbs 9117 | Bijan Robinson 8879 | CeeDee Lamb 8273
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9158 | Jahmyr Gibbs 9112 | Bijan Robinson 8882 | CeeDee Lamb 8270
   [publish] ok - 586 assets live
 
 [format] 1qb-12tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9250 | Jahmyr Gibbs 9101 | Bijan Robinson 8769 | CeeDee Lamb 8264
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9172 | Jahmyr Gibbs 9109 | Bijan Robinson 8870 | CeeDee Lamb 8281
   [publish] ok - 586 assets live
 
 [format] 1qb-14tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9140 | Jahmyr Gibbs 9108 | Bijan Robinson 8876 | CeeDee Lamb 8247
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9145 | Jahmyr Gibbs 9115 | Bijan Robinson 8893 | CeeDee Lamb 8261
   [publish] ok - 586 assets live
 
 [format] 1qb-14tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9261 | Jahmyr Gibbs 9100 | Bijan Robinson 8769 | CeeDee Lamb 8263
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9267 | Jahmyr Gibbs 9107 | Bijan Robinson 8780 | CeeDee Lamb 8283
   [publish] ok - 586 assets live
 
 [format] 1qb-14tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
+  [fantasycalc] 419 assets, 2 unmatched
   [dynastyprocess] 603 assets, 5 unmatched
   [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9275 | Jahmyr Gibbs 9096 | Bijan Robinson 8769 | CeeDee Lamb 8262
-  [publish] ok - 586 assets live
-
-[format] 1qb-16tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9250 | Jahmyr Gibbs 9101 | Bijan Robinson 8769 | CeeDee Lamb 8264
-  [publish] ok - 586 assets live
-
-[format] 1qb-16tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9250 | Jahmyr Gibbs 9101 | Bijan Robinson 8769 | CeeDee Lamb 8264
-  [publish] ok - 586 assets live
-
-[format] 1qb-16tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 575 with 30d trend; history depth 45d
-  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9250 | Jahmyr Gibbs 9101 | Bijan Robinson 8769 | CeeDee Lamb 8264
-  [publish] ok - 586 assets live
-
-[format] sf-8tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9802 | Jahmyr Gibbs 9191 | Ja'Marr Chase 9069 | Bijan Robinson 8534
-  [publish] ok - 586 assets live
-
-[format] sf-8tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9826 | Jahmyr Gibbs 9141 | Ja'Marr Chase 9067 | Bijan Robinson 8489
-  [publish] ok - 586 assets live
-
-[format] sf-8tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9884 | Jahmyr Gibbs 9205 | Ja'Marr Chase 9125 | Bijan Robinson 8557
-  [publish] ok - 586 assets live
-
-[format] sf-10tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9733 | Jahmyr Gibbs 9108 | Ja'Marr Chase 8985 | Bijan Robinson 8455
-  [publish] ok - 586 assets live
-
-[format] sf-10tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9778 | Jahmyr Gibbs 9092 | Ja'Marr Chase 9022 | Joe Burrow 8469
-  [publish] ok - 586 assets live
-
-[format] sf-10tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9813 | Jahmyr Gibbs 9120 | Ja'Marr Chase 9053 | Bijan Robinson 8475
-  [publish] ok - 586 assets live
-
-[format] sf-12tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9719 | Jahmyr Gibbs 9082 | Ja'Marr Chase 8968 | Joe Burrow 8522
-  [publish] ok - 586 assets live
-
-[format] sf-12tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9764 | Jahmyr Gibbs 9075 | Ja'Marr Chase 9006 | Joe Burrow 8562
-  [publish] ok - 586 assets live
-
-[format] sf-12tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9801 | Jahmyr Gibbs 9076 | Ja'Marr Chase 9036 | Joe Burrow 8559
-  [publish] ok - 586 assets live
-
-[format] sf-14tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9723 | Jahmyr Gibbs 9080 | Ja'Marr Chase 9015 | Joe Burrow 8537
-  [publish] ok - 586 assets live
-
-[format] sf-14tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9806 | Jahmyr Gibbs 9073 | Ja'Marr Chase 9040 | Joe Burrow 8577
-  [publish] ok - 586 assets live
-
-[format] sf-14tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9803 | Ja'Marr Chase 9083 | Jahmyr Gibbs 9072 | Joe Burrow 8574
-  [publish] ok - 586 assets live
-
-[format] sf-16tm-0ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9801 | Jahmyr Gibbs 9076 | Ja'Marr Chase 9036 | Joe Burrow 8559
-  [publish] ok - 586 assets live
-
-[format] sf-16tm-0.5ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9801 | Jahmyr Gibbs 9076 | Ja'Marr Chase 9036 | Joe Burrow 8559
-  [publish] ok - 586 assets live
-
-[format] sf-16tm-1ppr
-  [fantasycalc] 420 assets, 2 unmatched
-  [dynastyprocess] 603 assets, 5 unmatched
-  [history] 559 assets carry long-horizon trend
-  [blend] 586 assets from 2 sources; 573 with 30d trend; history depth 45d
-  [top5] Josh Allen 10000 | Jaxon Smith-Njigba 9801 | Jahmyr Gibbs 9076 | Ja'Marr Chase 9036 | Joe Burrow 8559
-  [publish] ok - 586 assets live
-
-[pipeline] done. published: 1qb-8tm-0ppr, 1qb-8tm-0.5ppr, 1qb-8tm-1ppr, 1qb-10tm-0ppr, 1qb-10tm-0.5ppr, 1qb-10tm-1ppr, 1qb-12tm-0ppr, 1qb-12tm-0.5ppr, 1qb-12tm-1ppr, 1qb-14tm-0ppr, 1qb-14tm-0.5ppr, 1qb-14tm-1ppr, 1qb-16tm-0ppr, 1qb-16tm-0.5ppr, 1qb-16tm-1ppr, sf-8tm-0ppr, sf-8tm-0.5ppr, sf-8tm-1ppr, sf-10tm-0ppr, sf-10tm-0.5ppr, sf-10tm-1ppr, sf-12tm-0ppr, sf-12tm-0.5ppr, sf-12tm-1ppr, sf-14tm-0ppr, sf-14tm-0.5ppr, sf-14tm-1ppr, sf-16tm-0ppr, sf-16tm-0.5ppr, sf-16tm-1ppr
+  [blend] 586 assets from 2 sources; 576 with 30d trend; history depth 45d
+  [top5] Jaxon Smith-Njigba 10000 | Ja'Marr Chase 9281 | Jahmyr Gibbs 9103 | Bijan Robinson 8780 | CeeDee Lamb 8281
+[pipeline] fatal: Error: publish failed 500: {"error":"KV PUT failed: 429 Too Many Requests"}
+    at publish (file:///home/runner/work/dynasty-values/dynasty-values/pipeline/run.mjs:145:22)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async main (file:///home/runner/work/dynasty-values/dynasty-values/pipeline/run.mjs:323:17)
